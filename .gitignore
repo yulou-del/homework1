@@ -1,0 +1,17 @@
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.htm
+*.dep
+*.uvguix.*
+*.uvoptx
+*.bak
+.vscode/
+DebugConfig/
+Objects/
+Listings/
